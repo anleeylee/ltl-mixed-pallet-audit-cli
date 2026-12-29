@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ltl-mixed-pallet-audit-cli"
+version = "1.0.0"
+description = "Audit mixed-pallet Item 640 documentation, 5% commodity shares, pallet tare class and carrier weight discrepancies in batch."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "LTLToolkit open-source contributors"}]
+
+[project.scripts]
+ltl-mixed-pallet-audit-cli = "ltl_mixed_pallet_audit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

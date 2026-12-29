@@ -1,0 +1,12 @@
+{
+  "title": "NMFC Item 640 Mixed Pallet Audit Scenarios",
+  "id": "leeanleey/ltl-item640-mixed-pallet-scenarios",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "slug": "ltl-item640-mixed-pallet-scenarios",
+  "description": "# NMFC Item 640 Mixed Pallet Audit Scenarios\n\nBatch Item 640 Sec. 3(b) checks for mixed pallets: commodity weight shares, pallet-tare class, generic versus itemized rating, weight discrepancies and documentation gaps.\n\nThis CC BY 4.0 dataset accompanies the open-source [LTL Mixed Pallet Item 640 Audit CLI](https://github.com/anleeylee/ltl-mixed-pallet-audit-cli) and the [LTLToolkit mixed pallet freight class calculator](https://ltltoolkit.com/tools/mixed-pallet-freight-class-calculator/). It contains observed reference values, formula-derived benchmarks and clearly labeled synthetic scenarios; it does not contain customer records or live carrier rates.\n\n## Tables\n\n- **item640_requirements.csv** — 7 rows\n- **mixed_pallet_scenarios.csv** — 30 rows\n- **weight_discrepancy_cases.csv** — 12 rows\n- **data_dictionary.csv** — 31 rows\n\n## Reproduce and cite\n\nRun `python reproduce.py --output reproduced` to recreate all CSV files. See `SOURCES.md` and `data_dictionary.csv` for provenance and field definitions. Software: [https://github.com/anleeylee/ltl-mixed-pallet-audit-cli](https://github.com/anleeylee/ltl-mixed-pallet-audit-cli). Website: [https://ltltoolkit.com/](https://ltltoolkit.com/). Verify current NMFTA and carrier rules before operational use.\n",
+  "keywords": []
+}

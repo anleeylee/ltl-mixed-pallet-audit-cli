@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anleeylee.github.io/ltl-mixed-pallet-audit-cli/sitemap.xml

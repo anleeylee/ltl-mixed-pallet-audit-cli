@@ -1,0 +1,13 @@
+case_id,synthetic,documented_total_lb,actual_total_lb,positive_discrepancy_lb,allocated_class,allocation_rule,record_type
+D-01,TRUE,800,800,0,85,highest-classed article,derived_from_synthetic_inputs
+D-02,TRUE,810,827,17,92.5,highest-classed article,derived_from_synthetic_inputs
+D-03,TRUE,820,854,34,100,highest-classed article,derived_from_synthetic_inputs
+D-04,TRUE,830,881,51,125,highest-classed article,derived_from_synthetic_inputs
+D-05,TRUE,840,908,68,175,highest-classed article,derived_from_synthetic_inputs
+D-06,TRUE,850,935,85,250,highest-classed article,derived_from_synthetic_inputs
+D-07,TRUE,860,962,102,300,highest-classed article,derived_from_synthetic_inputs
+D-08,TRUE,870,989,119,400,highest-classed article,derived_from_synthetic_inputs
+D-09,TRUE,880,896,16,50,highest-classed article,derived_from_synthetic_inputs
+D-10,TRUE,890,923,33,55,highest-classed article,derived_from_synthetic_inputs
+D-11,TRUE,900,950,50,60,highest-classed article,derived_from_synthetic_inputs
+D-12,TRUE,910,977,67,65,highest-classed article,derived_from_synthetic_inputs

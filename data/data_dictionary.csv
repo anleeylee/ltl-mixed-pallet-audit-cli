@@ -1,0 +1,32 @@
+table,column,data_type,description,provenance
+item640_requirements.csv,requirement_id,string,Requirement id,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+item640_requirements.csv,requirement,string,Requirement,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+item640_requirements.csv,applies_when,string,Applies when,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+item640_requirements.csv,failure_effect,string,Failure effect,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+item640_requirements.csv,rule_version,string,Rule version,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+item640_requirements.csv,record_type,string,"Observed source value, formula-derived benchmark or labeled synthetic scenario",See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+item640_requirements.csv,source_url,string,Stable public source or methodology URL used for verification,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,scenario_id,string,Scenario id,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,synthetic,string,"TRUE marks a constructed test scenario, not a customer or carrier record",See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,commodity_1_weight_lb,number,Commodity 1 weight lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,commodity_1_class,number,Commodity 1 class,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,commodity_2_weight_lb,number,Commodity 2 weight lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,commodity_2_class,number,Commodity 2 class,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,pallet_tare_lb,number,Pallet tare lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,gross_weight_lb,number,Gross weight lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,commodity_1_share,number,Commodity 1 share,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,commodity_2_share,number,Commodity 2 share,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,generic_bol_class,number,Generic bol class,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,pallet_tare_class,string,Pallet tare class,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,weight_discrepancy_lb,number,Weight discrepancy lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,highest_class_discrepancy_allocation_lb,number,Highest class discrepancy allocation lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,documentation_complete,string,Documentation complete,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+mixed_pallet_scenarios.csv,record_type,string,"Observed source value, formula-derived benchmark or labeled synthetic scenario",See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,case_id,string,Case id,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,synthetic,string,"TRUE marks a constructed test scenario, not a customer or carrier record",See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,documented_total_lb,number,Documented total lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,actual_total_lb,number,Actual total lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,positive_discrepancy_lb,number,Positive discrepancy lb,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,allocated_class,number,Allocated class,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,allocation_rule,string,Allocation rule,See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.
+weight_discrepancy_cases.csv,record_type,string,"Observed source value, formula-derived benchmark or labeled synthetic scenario",See record_type/data_provenance and SOURCES.md; derived rows are reproducible with the bundled script.

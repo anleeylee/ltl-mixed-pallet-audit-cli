@@ -1,0 +1,45 @@
+{
+  "pallets": [
+    {
+      "pallet_id": "P-001",
+      "tare_weight": 40,
+      "actual_total_weight": 1100,
+      "compliant_packaging": true,
+      "itemized_bol": true,
+      "packing_slip": true,
+      "pallet_weight_line": true,
+      "commodities": [
+        {
+          "description": "Auto parts",
+          "class": 70,
+          "weight": 160
+        },
+        {
+          "description": "Apparel cartons",
+          "class": 85,
+          "weight": 800
+        }
+      ]
+    },
+    {
+      "pallet_id": "P-002",
+      "tare_weight": 0,
+      "compliant_packaging": true,
+      "itemized_bol": false,
+      "packing_slip": false,
+      "pallet_weight_line": false,
+      "commodities": [
+        {
+          "description": "Hardware",
+          "class": 65,
+          "weight": 500
+        },
+        {
+          "description": "Foam panels",
+          "class": 125,
+          "weight": 300
+        }
+      ]
+    }
+  ]
+}
